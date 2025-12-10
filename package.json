@@ -1,0 +1,15 @@
+{
+  "name": "playwright-mcp-docker",
+  "version": "1.0.0",
+  "description": "Playwright E2E tests and MCP server runnable inside Docker.",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "test:e2e": "playwright test",
+    "mcp:playwright": "npx @playwright/mcp"
+  },
+  "devDependencies": {
+    "@playwright/mcp": "^1.0.2",
+    "@playwright/test": "^1.49.0"
+  }
+}
