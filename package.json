@@ -9,7 +9,7 @@
     "mcp:playwright": "npx @playwright/mcp"
   },
   "devDependencies": {
-    "@playwright/mcp": "^1.0.2",
+    "@playwright/mcp": "0.0.52",
     "@playwright/test": "^1.49.0"
   }
 }
